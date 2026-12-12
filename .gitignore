@@ -1,0 +1,13 @@
+.DS_Store
+bin/
+*.FCBak
+pcb/*-backups/
+pcb/.history/
+
+.vscode/
+.vs/
+.idea/
+!.idea/custom-compiler.xml
+
+__pycache__/
+*.pyc
